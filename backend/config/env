@@ -1,0 +1,36 @@
+NODE_ENV=development
+PORT=3001
+MONGODB_URI=mongodb://aiphoto_app:aiphoto123@127.0.0.1:27017/ai_photography?authSource=ai_photography
+MONGO_MAX_POOL=50
+MONGO_MIN_POOL=5
+# Optional. Leave empty to disable caching (API still works, straight from MongoDB).
+REDIS_URL=
+CACHE_TTL_SECONDS=600
+# Replaces the "https://YOUR-CDN" placeholder host found in the JSON preview_url values.
+# Empty = relative paths (/Images/..., /hair/images/...). To return full URLs set e.g. https://aiphotography.brainfungames.com
+CDN_BASE_URL=
+# Directory containing the *_templates.json files (used by `npm run seed`).
+CORS_ORIGIN=*
+SEED_DIR="../New Json"
+API_KEY=aZKvy6tHJkkoslucScxkRZez311tQPwEhSBQmQeohI7Gs2ThJ0vu39VQZaevGYu4
+#API_KEY=dBsmDmHG5drQ9hNhOTHQVtGqM5nhRi1XexpbvbTheNFnMYXR9XrCrfs6YxITWBnA
+#MONGODB_URI=mongodb://127.0.0.1:27017/hair-backend
+DEBUG=true
+
+# --- Apple App Attest (see docs/APP_ATTEST.md) ---
+APP_ATTEST_TEAM_ID=7QPZ5QZUJS
+APP_ATTEST_BUNDLE_ID=com.trending.photomaker
+APP_ATTEST_ENVIRONMENT=development
+
+# monitor = log only (rollout). Switch to enforce once the iOS build is live.
+APP_ATTEST_MODE=enforce
+APP_ATTEST_CHALLENGE_TTL_SECONDS=300
+APP_ATTEST_CLOCK_SKEW_SECONDS=300
+APP_ATTEST_ENABLED=false    # attest band: koi bhi request bina headers ke chalegi
+#APP_ATTEST_ENABLED=true     # attest chalu (default, line na ho to bhi chalu)
+
+# --- Admin API (Top Carousel ordering): set a long random value to enable /admin routes; empty = disabled ---
+# ADMIN_API_KEY=
+# CAROUSEL_DIR=../New Json/Top Caraosel
+# Top Carousel entry ids always shown first, in this order (comma separated), e.g. diwali or diwali,christmas. Empty = normal order. Needs a restart.
+TOP_CAROUSEL_FIRST=halloween, diwali, christmas, cinematic
